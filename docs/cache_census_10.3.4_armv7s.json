@@ -1,0 +1,731 @@
+{
+ "_comment": "armv7s trapping-instruction census of iPhone5 iOS 10.3.4 dyld_shared_cache_armv7s. totals across all 1120 images; images = top 60 by count.",
+ "totals": {
+  "div": 21156,
+  "vfp_fma": 315,
+  "neon_fma": 272,
+  "total": 21743
+ },
+ "top_images": [
+  {
+   "image": "/System/Library/Frameworks/ModelIO.framework/ModelIO",
+   "arch": "armv7s",
+   "div": 2547,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 2547
+   },
+   "total": 2547
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/EmbeddedAcousticRecognition.framework/EmbeddedAcousticRecognition",
+   "arch": "armv7s",
+   "div": 1210,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 1210
+   },
+   "total": 1210
+  },
+  {
+   "image": "/System/Library/Frameworks/Accelerate.framework/Frameworks/vImage.framework/vImage",
+   "arch": "armv7s",
+   "div": 1037,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "\u0001\b": 1037
+   },
+   "total": 1037
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/VectorKit.framework/VectorKit",
+   "arch": "armv7s",
+   "div": 969,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 969
+   },
+   "total": 969
+  },
+  {
+   "image": "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+   "arch": "armv7s",
+   "div": 957,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 957
+   },
+   "total": 957
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/MediaLibraryCore.framework/MediaLibraryCore",
+   "arch": "armv7s",
+   "div": 777,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 777
+   },
+   "total": 777
+  },
+  {
+   "image": "/System/Library/Frameworks/AudioToolbox.framework/libAudioDSP.dylib",
+   "arch": "armv7s",
+   "div": 698,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 698
+   },
+   "total": 698
+  },
+  {
+   "image": "/System/Library/Frameworks/OpenGLES.framework/libGLProgrammability.dylib",
+   "arch": "armv7s",
+   "div": 522,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 522
+   },
+   "total": 522
+  },
+  {
+   "image": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+   "arch": "armv7s",
+   "div": 475,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 475
+   },
+   "total": 475
+  },
+  {
+   "image": "/System/Library/Frameworks/AudioToolbox.framework/AudioCodecs",
+   "arch": "armv7s",
+   "div": 405,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 405
+   },
+   "total": 405
+  },
+  {
+   "image": "/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libLAPACK.dylib",
+   "arch": "armv7s",
+   "div": 389,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "M\u00bbS\u0005\u000e\u0001\b": 389
+   },
+   "total": 389
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/VideoProcessing.framework/VideoProcessing",
+   "arch": "armv7s",
+   "div": 388,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 388
+   },
+   "total": 388
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/IPTelephony.framework/Support/libIPTelephony.dylib",
+   "arch": "armv7s",
+   "div": 346,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 346
+   },
+   "total": 346
+  },
+  {
+   "image": "/System/Library/CoreServices/RawCamera.bundle/RawCamera",
+   "arch": "armv7s",
+   "div": 323,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 323
+   },
+   "total": 323
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/NLP.framework/NLP",
+   "arch": "armv7s",
+   "div": 321,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 321
+   },
+   "total": 321
+  },
+  {
+   "image": "/usr/lib/libmecabra.dylib",
+   "arch": "armv7s",
+   "div": 315,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 315
+   },
+   "total": 315
+  },
+  {
+   "image": "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+   "arch": "armv7s",
+   "div": 287,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "MusicClientContext jsPlaybackCoordinator]": 287
+   },
+   "total": 287
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/GeoServices.framework/GeoServices",
+   "arch": "armv7s",
+   "div": 283,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 283
+   },
+   "total": 283
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/SDAPI.framework/SDAPI",
+   "arch": "armv7s",
+   "div": 269,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 269
+   },
+   "total": 269
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary",
+   "arch": "armv7s",
+   "div": 251,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 251
+   },
+   "total": 251
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/CVML.framework/CVML",
+   "arch": "armv7s",
+   "div": 249,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 249
+   },
+   "total": 249
+  },
+  {
+   "image": "/System/Library/Frameworks/MetalPerformanceShaders.framework/MetalPerformanceShaders",
+   "arch": "armv7s",
+   "div": 233,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "ChangedBlock:]": 233
+   },
+   "total": 233
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/WebCore.framework/WebCore",
+   "arch": "armv7s",
+   "div": 211,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 211
+   },
+   "total": 211
+  },
+  {
+   "image": "/usr/lib/libLLVM.dylib",
+   "arch": "armv7s",
+   "div": 198,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 198
+   },
+   "total": 198
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/AppleJPEG.framework/AppleJPEG",
+   "arch": "armv7s",
+   "div": 191,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 191
+   },
+   "total": 191
+  },
+  {
+   "image": "/System/Library/Frameworks/CoreText.framework/CoreText",
+   "arch": "armv7s",
+   "div": 182,
+   "vfp_fma": 6,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 188
+   },
+   "total": 188
+  },
+  {
+   "image": "/usr/lib/libsqlite3.dylib",
+   "arch": "armv7s",
+   "div": 178,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 178
+   },
+   "total": 178
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/LanguageModeling.framework/LanguageModeling",
+   "arch": "armv7s",
+   "div": 160,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "[PXMemoriesFeedUIViewController _handleScrollViewLongPress:]": 160
+   },
+   "total": 160
+  },
+  {
+   "image": "/System/Library/Frameworks/SceneKit.framework/SceneKit",
+   "arch": "armv7s",
+   "div": 153,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 153
+   },
+   "total": 153
+  },
+  {
+   "image": "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+   "arch": "armv7s",
+   "div": 151,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 151
+   },
+   "total": 151
+  },
+  {
+   "image": "/usr/lib/system/libsystem_m.dylib",
+   "arch": "armv7s",
+   "div": 0,
+   "vfp_fma": 150,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 150
+   },
+   "total": 150
+  },
+  {
+   "image": "/System/Library/Frameworks/MediaPlayer.framework/MediaPlayer",
+   "arch": "armv7s",
+   "div": 148,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 148
+   },
+   "total": 148
+  },
+  {
+   "image": "/usr/lib/libprotobuf.dylib",
+   "arch": "armv7s",
+   "div": 147,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 147
+   },
+   "total": 147
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/NotesShared.framework/NotesShared",
+   "arch": "armv7s",
+   "div": 147,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 147
+   },
+   "total": 147
+  },
+  {
+   "image": "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+   "arch": "armv7s",
+   "div": 145,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 145
+   },
+   "total": 145
+  },
+  {
+   "image": "/System/Library/Frameworks/CoreTelephony.framework/Support/libCommCenterCommandDrivers.dylib",
+   "arch": "armv7s",
+   "div": 142,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 142
+   },
+   "total": 142
+  },
+  {
+   "image": "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+   "arch": "armv7s",
+   "div": 133,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 133
+   },
+   "total": 133
+  },
+  {
+   "image": "/System/Library/TextInput/libTextInputCore.dylib",
+   "arch": "armv7s",
+   "div": 133,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 133
+   },
+   "total": 133
+  },
+  {
+   "image": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+   "arch": "armv7s",
+   "div": 132,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "\u0088": 132
+   },
+   "total": 132
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/AirPlaySender.framework/AirPlaySender",
+   "arch": "armv7s",
+   "div": 55,
+   "vfp_fma": 0,
+   "neon_fma": 75,
+   "arm_mode": 0,
+   "functions": {
+    "?": 130
+   },
+   "total": 130
+  },
+  {
+   "image": "/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libBLAS.dylib",
+   "arch": "armv7s",
+   "div": 0,
+   "vfp_fma": 100,
+   "neon_fma": 27,
+   "arm_mode": 127,
+   "functions": {
+    "tVerticalMotionRelativeValue:]": 127
+   },
+   "total": 127
+  },
+  {
+   "image": "/System/Library/Frameworks/OpenGLES.framework/GLEngine.bundle/GLEngine",
+   "arch": "armv7s",
+   "div": 121,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 121
+   },
+   "total": 121
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/MediaControlSender.framework/MediaControlSender",
+   "arch": "armv7s",
+   "div": 41,
+   "vfp_fma": 0,
+   "neon_fma": 75,
+   "arm_mode": 0,
+   "functions": {
+    "?": 116
+   },
+   "total": 116
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/MobileSpotlightIndex.framework/MobileSpotlightIndex",
+   "arch": "armv7s",
+   "div": 114,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 114
+   },
+   "total": 114
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/iAdCore.framework/iAdCore",
+   "arch": "armv7s",
+   "div": 114,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 114
+   },
+   "total": 114
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/CoreSymbolication.framework/CoreSymbolication",
+   "arch": "armv7s",
+   "div": 108,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 108
+   },
+   "total": 108
+  },
+  {
+   "image": "/usr/lib/libcmph.dylib",
+   "arch": "armv7s",
+   "div": 106,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 106
+   },
+   "total": 106
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/PhysicsKit.framework/PhysicsKit",
+   "arch": "armv7s",
+   "div": 103,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 103
+   },
+   "total": 103
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/MediaKit.framework/MediaKit",
+   "arch": "armv7s",
+   "div": 98,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 98
+   },
+   "total": 98
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/Symbolication.framework/Symbolication",
+   "arch": "armv7s",
+   "div": 94,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 94
+   },
+   "total": 94
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/GameKitServices.framework/Frameworks/AVConference.framework/AVConference",
+   "arch": "armv7s",
+   "div": 94,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 94
+   },
+   "total": 94
+  },
+  {
+   "image": "/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libvMisc.dylib",
+   "arch": "armv7s",
+   "div": 0,
+   "vfp_fma": 0,
+   "neon_fma": 91,
+   "arm_mode": 0,
+   "functions": {
+    "?": 91
+   },
+   "total": 91
+  },
+  {
+   "image": "/System/Library/Frameworks/SpriteKit.framework/SpriteKit",
+   "arch": "armv7s",
+   "div": 88,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 88
+   },
+   "total": 88
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/HealthDaemon.framework/HealthDaemon",
+   "arch": "armv7s",
+   "div": 87,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 87
+   },
+   "total": 87
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/MetalTools.framework/MetalTools",
+   "arch": "armv7s",
+   "div": 87,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 87
+   },
+   "total": 87
+  },
+  {
+   "image": "/System/Library/PrivateFrameworks/FaceCore.framework/FaceCore",
+   "arch": "armv7s",
+   "div": 86,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 86
+   },
+   "total": 86
+  },
+  {
+   "image": "/System/Library/Frameworks/CoreImage.framework/CoreImage",
+   "arch": "armv7s",
+   "div": 79,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 79
+   },
+   "total": 79
+  },
+  {
+   "image": "/usr/lib/libtailspin.dylib",
+   "arch": "armv7s",
+   "div": 79,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 79
+   },
+   "total": 79
+  },
+  {
+   "image": "/System/Library/Frameworks/Foundation.framework/Foundation",
+   "arch": "armv7s",
+   "div": 72,
+   "vfp_fma": 4,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "\u0005\u000e\u0001\b": 76
+   },
+   "total": 76
+  },
+  {
+   "image": "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+   "arch": "armv7s",
+   "div": 74,
+   "vfp_fma": 0,
+   "neon_fma": 0,
+   "arm_mode": 0,
+   "functions": {
+    "?": 74
+   },
+   "total": 74
+  }
+ ]
+}

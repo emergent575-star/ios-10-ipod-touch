@@ -1,0 +1,39 @@
+{
+  "_comment": "Verified patch anchors for iPod5,1 iOS 9.3.5 (13G36) kernel (xnu-3248.61). All VA are kernelcache virtual addresses; Thumb funcs are even here, set |1 when used as a branch/pointer target.",
+  "kernel_macho": "kernel.n78.macho",
+  "text": {"vmaddr": "0x80001000", "vmsize": "0x3e5000"},
+  "sysent": {
+    "vmaddr": "0x803ea654", "stride": 12, "count": 500,
+    "entry": "{ void* sy_call; int32 sy_return_type; int16 sy_narg; uint16 sy_arg_bytes }",
+    "nosys_enosys": "0x802c0c51", "invalid_sigsys": "0x802c0c61",
+    "rename128": "0x800f58d5", "renameat465": "0x800f5925", "rename_ext488": "0x800f58f9"
+  },
+  "grade_binary": {
+    "func": "0x80303454_region", "tbb_table_vmaddr": "0x80303410",
+    "host_subtype_index": "host_cpusubtype - 5",
+    "v7s_host_block": "0x80303490",
+    "patch": "set tbb[4] (host V7=9) and tbb[5] (host V7F=10, our A5/Cortex-A9) to 0x40 so both dispatch to the V7S host block, which grades armv7s(11) binaries as runnable"
+  },
+  "sleh_undef": {
+    "vmaddr": "0x800cc40c", "args": "r0=arm_saved_state*, r1=arm_vfpsaved_state*",
+    "displace_bytes": 8,
+    "displaced_prologue": "push {r4,r5,r6,r7,lr}; add r7,sp,#0xc; push.w {r8,sl,fp}",
+    "resume_vmaddr": "0x800cc415",
+    "entry_patch": "ldr.w pc,[pc,#0] (DF F8 00 F0) ; .long tramp|1"
+  },
+  "cave": {
+    "host_kext": "com.apple.driver.AppleEmbeddedCompass",
+    "reason": "no compass node in n78 device-tree; never matches real hardware. Personality replaced with an IOResources match so the kext still LOADS at boot (kmod start stub returns 0), keeping its __TEXT/__DATA resident and out of flushNonloadedKexts.",
+    "text_section_vmaddr": "0x8113eef0", "text_section_size": "0x3830",
+    "data_common_vmaddr": "0x81144d00", "data_common_size": "0x98",
+    "kmod_info_note": "repoint kmod_info->start/stop to a6k_kmod_start/stop; zero __mod_init_func/__mod_term_func so no C++ ctors run"
+  },
+  "flush": {
+    "vmaddr": "0x80311f28",
+    "note": "OSKext::flushNonloadedKexts; patched to `bx lr` so prelinked kext text (the cave) is never reclaimed post-boot"
+  },
+  "amfi_cs": {
+    "cs_enforcement": "0x802bea61_symbol", "PE_i_can_has_debugger": "0x803888ed_symbol",
+    "mac_policy_register": "0x80303445_symbol"
+  }
+}

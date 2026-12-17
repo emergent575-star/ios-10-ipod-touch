@@ -1,0 +1,38 @@
+{
+  "_comment": "Single source of truth for the iOS 10 -> iOS 9 kernel syscall ABI bridge. Used by syscall_remap.py (userland stubs) and kpatch.py (sysent). Keep kernel/a6kshim.h in sync.",
+  "ios9_nsysent": 500,
+  "enosys_slot": 8,
+  "remap": {
+    "515": {"name": "ulock_wait",             "slot": 206, "narg": 5, "arg_bytes": 20, "handler": "a6k_sys_ulock_wait"},
+    "516": {"name": "ulock_wake",             "slot": 207, "narg": 4, "arg_bytes": 16, "handler": "a6k_sys_ulock_wake"},
+    "500": {"name": "getentropy",             "slot": 208, "narg": 2, "arg_bytes": 8,  "handler": "a6k_sys_getentropy"},
+    "520": {"name": "terminate_with_payload", "slot": 209, "narg": 9, "arg_bytes": 36, "handler": "a6k_sys_terminate_with_payload"},
+    "521": {"name": "abort_with_payload",     "slot": 210, "narg": 8, "arg_bytes": 32, "handler": "a6k_sys_abort_with_payload"},
+    "501": {"name": "necp_open",              "slot": 8},
+    "502": {"name": "necp_client_action",     "slot": 8},
+    "517": {"name": "fclonefileat",           "slot": 8},
+    "518": {"name": "fs_snapshot",            "slot": 8},
+    "177": {"name": "kdebug_typefilter",      "slot": 8},
+    "503": {"name": "enosys_reserved_503",    "slot": 8},
+    "504": {"name": "enosys_reserved_504",    "slot": 8},
+    "505": {"name": "enosys_reserved_505",    "slot": 8},
+    "506": {"name": "enosys_reserved_506",    "slot": 8},
+    "507": {"name": "enosys_reserved_507",    "slot": 8},
+    "508": {"name": "enosys_reserved_508",    "slot": 8},
+    "509": {"name": "enosys_reserved_509",    "slot": 8},
+    "510": {"name": "enosys_reserved_510",    "slot": 8},
+    "511": {"name": "enosys_reserved_511",    "slot": 8},
+    "512": {"name": "enosys_reserved_512",    "slot": 8},
+    "513": {"name": "enosys_reserved_513",    "slot": 8},
+    "514": {"name": "enosys_reserved_514",    "slot": 8},
+    "519": {"name": "enosys_reserved_519",    "slot": 8}
+  },
+  "_comment_reserved": "503-514 and 519 are `enosys` placeholders in the iOS 10 (xnu-3789) table: they return ENOSYS on iOS 10 too, but on iOS 9 they are >= nsysent(500) and dispatch to _invalid (SIGSYS). libsystem_kernel still emits svc stubs for them, so they are remapped to nosys(8) for a graceful ENOSYS.",
+  "replace": {
+    "488": {"name": "renameatx_np", "narg": 5, "arg_bytes": 20, "handler": "a6k_sys_renameatx_np"}
+  },
+  "chain": {
+    "orig_renameat": 465,
+    "orig_rename": 128
+  }
+}

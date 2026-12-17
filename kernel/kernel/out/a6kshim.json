@@ -1,0 +1,19 @@
+{
+  "image_size": 8696,
+  "symbols": {
+    "a6k_undef_tramp": 0,
+    "a6k_undef_displaced": 20,
+    "a6k_undef_resume": 48,
+    "a6k_undef_hook": 6742,
+    "a6k_sys_ulock_wait": 6850,
+    "a6k_ensure_init": 7488,
+    "a6k_sys_ulock_wake": 7746,
+    "a6k_sys_getentropy": 8044,
+    "a6k_sys_terminate_with_payload": 8148,
+    "a6k_sys_abort_with_payload": 8260,
+    "a6k_sys_renameatx_np": 8318,
+    "a6k_kmod_start": 8458,
+    "a6k_kmod_stop": 8462,
+    "a6k_ksyms": 8596
+  }
+}

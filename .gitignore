@@ -1,0 +1,10 @@
+*.o
+*.elf
+*.bin
+*.so
+build/
+tools/build/
+kernel/out/
+*.whl
+__pycache__/
+*.pyc
